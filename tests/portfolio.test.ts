@@ -175,6 +175,7 @@ test("site uses the meet0x.com domain and new social handles", async () => {
   expect(portfolio.links.website.href).toBe("https://meet0x.com");
   expect(portfolio.links.github.href).toBe("https://github.com/meet0x");
   expect(portfolio.links.x.href).toBe("https://x.com/Meet0x");
+  expect(portfolio.links.leetcode.href).toBe("https://leetcode.com/u/Meet0");
   expect(portfolio.links.linkedin.href).toBe("https://www.linkedin.com/in/meet0x");
   const all = JSON.stringify(portfolio);
   expect(all).not.toContain("Meet_644");

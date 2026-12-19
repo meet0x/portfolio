@@ -105,7 +105,7 @@ export const portfolio = {
       label: "/meet0x",
       href: "https://www.linkedin.com/in/meet0x",
     },
-    leetcode: { label: "leetcode", href: "https://leetcode.com/u/bugslayermeet" },
+    leetcode: { label: "leetcode", href: "https://leetcode.com/u/Meet0" },
     buymeacoffee: {
       label: "buymeacoffee",
       href: "https://buymeacoffee.com/shahmeet64k",

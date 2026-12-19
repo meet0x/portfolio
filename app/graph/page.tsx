@@ -57,7 +57,7 @@ const clusters = [
     domain: "Tech Ops & Strategy",
     nodes: [
       { label: "Zoolibots", detail: "ITC Ledger (GST reconciliation, planned) on 66 skills, 22 actions, MCP + Hono + Postgres", href: "https://github.com/meet0x/Zoolibots" },
-      { label: "Vijayratna Ent.", detail: "Tech Ops & AI Automation (1 yr)", href: "" },
+      { label: "Vijayratna Ent.", detail: "AI Engineer (1 yr)", href: "" },
       { label: "Consulting & Ops", detail: "Strategy, Product, Finance, Risk, Sales", href: "" },
       { label: "VIT Pune / AISSMS", detail: "B.Tech IT · Diploma CS (94.12%)", href: "" },
     ],

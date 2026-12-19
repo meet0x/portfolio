@@ -131,7 +131,7 @@ export const portfolio = {
       company: "SHINDE ROADLINES PRIVATE LIMITED",
       companyUrl:
         "https://tracxn.com/d/legal-entities/india/shinde-roadlines-private-limited/__2lUXPY1xYPdb8NuGgC49g_FTHdenoxRrMN-GDBKBgSw",
-      role: "Full Stack Engineer & ML Developer",
+      role: "Full Stack Engineer & ML Engineer",
       employmentType: "",
       location: "",
       summary:
@@ -158,7 +158,7 @@ export const portfolio = {
       monogram: "TG",
       company: "TechGigs LLP",
       companyUrl: "https://www.linkedin.com/company/techgigs/posts/",
-      role: "Flutter Developer Intern",
+      role: "Mobile Engineer",
       employmentType: "",
       location: "Pune",
       summary:
@@ -181,7 +181,7 @@ export const portfolio = {
       monogram: "VE",
       company: "Vijayratna Enterprises",
       companyUrl: "https://www.vijayratna.com",
-      role: "Technical Operations & AI Automation Developer",
+      role: "AI Engineer",
       employmentType: "",
       location: "Pune",
       summary:
@@ -570,7 +570,7 @@ export const portfolio = {
       "AI Engineer Pune",
       "Software Engineer Pune",
       "Technical Operations AI Automation",
-      "Full Stack Engineer ML Developer",
+      "Full Stack Engineer ML Engineer",
       "Shinde Roadlines",
       "TechGigs LLP Flutter",
       "Vijayratna Enterprises",

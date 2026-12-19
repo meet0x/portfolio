@@ -57,7 +57,7 @@ export function buildHomeStructuredData() {
           },
           {
             "@type": "Occupation",
-            name: "Technical Operations & AI Automation Developer",
+            name: "AI Engineer",
             occupationLocation: { "@type": "City", name: "Pune" },
           },
         ],

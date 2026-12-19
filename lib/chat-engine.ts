@@ -148,17 +148,17 @@ export function buildLocalPitchReply(
   }
   if (/\b(shinde|roadline|parcel|delivery|logistics)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **Shinde Roadlines (Aug 2024 – Apr 2025):** Full-Stack & ML Developer on the Integrated Parcel Management System—built mobile apps with live tracking and route optimization cutting simulated transit delays by **40%** (State Level **1st Prize / 450+ entries**).`
+      `- **Shinde Roadlines (Aug 2024 – Apr 2025):** Full Stack Engineer & ML Engineer on the Integrated Parcel Management System—built mobile apps with live tracking and route optimization cutting simulated transit delays by **40%** (State Level **1st Prize / 450+ entries**).`
     );
   }
   if (/\b(techgigs|flutter|dart|firebase)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **TechGigs LLP (Jun–Jul 2024):** Flutter Developer Intern—integrated REST APIs (**-35%** latency), built Firebase Auth + Cloud Functions + Firestore rules (**-25%** onboarding drop-off, **-22%** DB read/write overhead).`
+      `- **TechGigs LLP (Jun–Jul 2024):** Mobile Engineer—integrated REST APIs (**-35%** latency), built Firebase Auth + Cloud Functions + Firestore rules (**-25%** onboarding drop-off, **-22%** DB read/write overhead).`
     );
   }
   if (/\b(vijayratna|ops|operation|business|consult|strategy|finance|risk|sales|marketing|customer|ecommerce)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **Vijayratna Enterprises (Apr 2023 – Mar 2024):** Technical Operations & AI Automation Developer—automated invoicing, sales and risk tasks with SOP-based workflows.`
+      `- **Vijayratna Enterprises (Apr 2023 – Mar 2024):** AI Engineer—automated invoicing, sales and risk tasks with SOP-based workflows.`
     );
   }
 
@@ -265,7 +265,7 @@ export function buildLocalPitchReply(
   return [
     `**Meet Shah** is a B.Tech IT engineer at VIT Pune combining **AI/LLM systems, full-stack engineering, and technical business operations**:`,
     ``,
-    `- **Experience:** Shinde Roadlines (Full-Stack & ML), TechGigs LLP (Flutter/Firebase), and Vijayratna Enterprises (Tech Ops & AI Automation).`,
+    `- **Experience:** Shinde Roadlines (Full Stack Engineer & ML Engineer), TechGigs LLP (Mobile Engineer), and Vijayratna Enterprises (AI Engineer).`,
     `- **Impact:** **-35%** REST latency, **-22%** DB overhead, **-25%** analytics render latency, **-40%** simulated transit delays, and **2 merged PRs** in OmniRoute.`,
     `- **Awards:** State Level **1st Prize / 450+ entries**, VIT Hackspiration **2nd Place**, DIPEX 2025 Finalist.`,
     ``,

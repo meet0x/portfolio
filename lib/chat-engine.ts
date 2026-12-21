@@ -84,7 +84,7 @@ export function buildLocalPitchReply(
   // 1. Salary / compensation / notice period / availability
   if (/\b(salary|ctc|compensation|stipend|pay|notice|join|when can|availability|available)\b/.test(q)) {
     return [
-      `**Availability & Logistics:** Meet is **available immediately** for internships and engineering roles (Pune on-site/hybrid or Remote).`,
+      `**Availability & Logistics:** Meet is **available immediately** for internships and engineering roles (on-site or hybrid in Bangalore (HSR) or Pune, or remote).`,
       ``,
       `- For compensation or role-specific scheduling, please reach out directly at **${portfolio.email}** or book a quick slot via [15-min Calendly](${portfolio.calendlyUrl}).`,
       `- **Phone:** ${portfolio.phone}`,

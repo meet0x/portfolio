@@ -85,7 +85,7 @@ export default function ContactPage() {
           Contact {portfolio.name}
         </h1>
         <p className="mt-3 max-w-[58ch] text-[15.5px] leading-[1.65]" style={{ color: "var(--text-secondary)" }}>
-          {portfolio.availability} Based in {portfolio.locationFull}; available for on-site, hybrid, or remote engineering teams.
+          {portfolio.availability} Based in {portfolio.locationFull}; available for on-site, hybrid, or remote work in Pune and Bangalore (HSR).
         </p>
 
         <div className="hairline-t mt-8 space-y-4 pt-6">

@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "What roles is Meet Shah currently looking for?",
-    a: "Meet is open to summer internships and early-career roles in AI, backend, full-stack, data and technical operations. Work can be on-site or hybrid in Pune, or remote.",
+    a: "Meet is open to summer internships and early-career roles in AI, backend, full-stack, data and technical operations. Work can be on-site or hybrid in Bangalore (HSR) or Pune, or remote.",
   },
   {
     q: "What has Meet shipped in production or open source?",

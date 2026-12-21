@@ -84,7 +84,7 @@ export const portfolio = {
   fullName: "Meet Vidyut Shah",
   handle: "meet0x",
   status: "Building",
-  locations: "Pune / Remote",
+  locations: "Pune / Bangalore (HSR) / Remote",
   availability: "Open to Summer SWE, AI & Technical Ops Roles",
   roleLine: "AI Engineer, Full-Stack Software & Technical Operations Builder",
   email: "shahmeet644@gmail.com",

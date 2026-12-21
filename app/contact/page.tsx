@@ -7,7 +7,7 @@ import { getAbsoluteUrl, getSiteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact & Hiring",
   description:
-    "Contact Meet Shah for AI engineering, backend, full-stack, or technical operations roles. Direct email and 15-minute Calendly booking.",
+    "Contact Meet Shah for AI engineering, backend or full-stack roles. Direct email and 15-minute Calendly booking.",
   alternates: {
     canonical: getAbsoluteUrl("/contact"),
   },

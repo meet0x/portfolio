@@ -84,7 +84,6 @@ export function buildHomeStructuredData() {
           "Firebase",
           "REST APIs",
           "Data Intelligence",
-          "Technical Operations",
           "Business Operations",
           "Business Development",
           "Systems Design",

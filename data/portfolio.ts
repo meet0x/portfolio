@@ -86,7 +86,7 @@ export const portfolio = {
   status: "Building",
   locations: "Pune / Bangalore (HSR) / Remote",
   availability: "Open to Summer SWE, AI & Technical Ops Roles",
-  roleLine: "AI Engineer, Full-Stack Software & Technical Operations Builder",
+  roleLine: "AI Engineer & Full-Stack Software Engineer",
   email: "shahmeet644@gmail.com",
   phone: "+91 8080037798",
   locationFull: "Pune",
@@ -556,7 +556,7 @@ export const portfolio = {
   seo: {
     title: "Meet Shah — AI Engineer & Full-Stack Software Engineer",
     description:
-      "Meet Shah — AI Engineer & Full-Stack Software Engineer (VIT Pune). Builder of Zoolibots, FinVerify, DRISHYA & OmniRoute contributor. Open to SWE.",
+      "Meet Shah, AI Engineer and Full-Stack Software Engineer in Pune. I build modules and systems that compound: LLM verification, multi-agent systems and mobile apps.",
     keywords: [
       "Meet Shah",
       "Meet Shah AI",
@@ -567,7 +567,7 @@ export const portfolio = {
       "meet0x.com",
       "AI Engineer Pune",
       "Software Engineer Pune",
-      "Technical Operations AI Automation",
+      "AI Automation",
       "Full Stack Engineer ML Engineer",
       "Shinde Roadlines",
       "TechGigs LLP Flutter",

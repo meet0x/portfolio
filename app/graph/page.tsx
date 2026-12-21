@@ -7,7 +7,7 @@ import { getAbsoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Engineering Knowledge Graph",
   description:
-    "Architectural map of Meet Shah's AI, backend, geospatial, and technical operations systems across shipped GitHub repos and internships.",
+    "Architectural map of Meet Shah's AI, backend and geospatial systems across shipped GitHub repos and internships.",
   alternates: {
     canonical: getAbsoluteUrl("/graph"),
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     title: `Knowledge Graph · ${portfolio.name}`,
     description:
-      "Architectural map of Meet Shah's engineering systems, repos, and technical operations.",
+      "Architectural map of Meet Shah's engineering systems and repos.",
     url: getAbsoluteUrl("/graph"),
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Meet Shah Knowledge Graph" }],
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `Knowledge Graph · ${portfolio.name}`,
     description:
-      "Architectural map of Meet Shah's engineering systems, repos, and technical operations.",
+      "Architectural map of Meet Shah's engineering systems and repos.",
     images: ["/twitter-image"],
   },
 };

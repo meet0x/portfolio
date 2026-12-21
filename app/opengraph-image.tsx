@@ -7,7 +7,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 export default function OpenGraphImage() {
-  const statusLine = portfolio.locationFull;
+  const statusLine = portfolio.locations;
   const subtitleLine = `${portfolio.roleLine}. I build modules and systems that compound.`;
   const statsLine = `${contributions.totalContributions} contributions · ${contributions.activeDays} active days · ${contributions.longestStreak}d streak`;
 

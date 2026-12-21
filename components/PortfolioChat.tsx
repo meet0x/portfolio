@@ -20,7 +20,7 @@ const QUICK_PROMPTS = [
   "Why hire Meet for an AI / SWE role?",
   "Pitch Meet for Technical Ops & Consulting",
   "Walk through FinVerify, DRISHYA & Shinde Roadlines",
-  "Share resume and availability",
+  "Share availability and book a call",
 ];
 
 function renderInlineFormatted(text: string) {
@@ -153,7 +153,7 @@ export function PortfolioChat() {
           role: "assistant",
           content:
             data.message ||
-            `Reach ${portfolio.name} directly at ${portfolio.email} or view his [resume](${portfolio.resumeUrl}).`,
+            `Reach ${portfolio.name} directly at ${portfolio.email} or book a [15-min call](${portfolio.calendlyUrl}).`,
         },
       ]);
     } catch {
@@ -162,7 +162,7 @@ export function PortfolioChat() {
         {
           id: `${Date.now()}-e`,
           role: "assistant",
-          content: `Connection interrupted. You can still view Meet's [resume](${portfolio.resumeUrl}) or email **${portfolio.email}**.`,
+          content: `Connection interrupted. You can still email **${portfolio.email}** or book a [15-min call](${portfolio.calendlyUrl}).`,
         },
       ]);
     } finally {
@@ -290,15 +290,6 @@ export function PortfolioChat() {
             </div>
 
             <div className="flex items-center gap-2">
-              <a
-                href={portfolio.resumeUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="muted-link"
-              >
-                resume ↗
-              </a>
-              <span aria-hidden="true">·</span>
               <a
                 href={portfolio.calendlyUrl}
                 target="_blank"

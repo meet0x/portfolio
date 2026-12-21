@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     q: "How can recruiters or teams schedule an intro call?",
-    a: "Book a 15-minute call with his Calendly link. Download his resume from Google Drive. Or email shahmeet644@gmail.com.",
+    a: "Book a 15-minute call with his Calendly link. Or email shahmeet644@gmail.com.",
   },
 ];
 

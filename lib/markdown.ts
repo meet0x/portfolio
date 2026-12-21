@@ -15,7 +15,6 @@ export function renderPortfolioMarkdown(): string {
     `linkedin: "${portfolio.links.linkedin.href}"`,
     `x: "${portfolio.links.x.href}"`,
     `email: "${portfolio.email}"`,
-    `resume: "${portfolio.resumeUrl}"`,
     `book_call: "${portfolio.calendlyUrl}"`,
     "---",
     "",

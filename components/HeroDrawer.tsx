@@ -56,23 +56,6 @@ export function HeroDrawer() {
         </span>
 
         <a
-          href={portfolio.resumeUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="muted-link"
-          style={{
-            color: "var(--text-muted)",
-            textDecorationColor: "var(--border-strong)",
-          }}
-        >
-          resume ↗
-        </a>
-
-        <span style={{ color: "var(--text-muted)" }} aria-hidden="true">
-          ·
-        </span>
-
-        <a
           href={portfolio.calendlyUrl}
           target="_blank"
           rel="noopener noreferrer"

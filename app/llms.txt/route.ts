@@ -14,7 +14,7 @@ export function GET() {
     `> ${portfolio.bio.replaceAll("**", "")}`,
     "",
     "## Primary Documents",
-    `- [Full Portfolio Markdown](${getAbsoluteUrl("/index.md")}): Structured resume, work, technical operations, projects, open source, and credentials.`,
+    `- [Full Portfolio Markdown](${getAbsoluteUrl("/index.md")}): Structured profile, work, technical operations, projects, open source, and credentials.`,
     `- [Full Corpus for LLMs](${getAbsoluteUrl("/llms-full.txt")}): Portfolio plus complete text and Mermaid specs of all ${posts.length} articles.`,
     `- [Human Portfolio](${getAbsoluteUrl("/")}): Editorial technical ledger.`,
     `- [About & FAQ](${getAbsoluteUrl("/about")}): Engineering philosophy, certifications, and FAQ.`,

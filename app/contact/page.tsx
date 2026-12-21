@@ -7,7 +7,7 @@ import { getAbsoluteUrl, getSiteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact & Hiring",
   description:
-    "Contact Meet Shah for AI engineering, backend, full-stack, or technical operations roles. Direct email, resume link, and 15-minute Calendly booking.",
+    "Contact Meet Shah for AI engineering, backend, full-stack, or technical operations roles. Direct email and 15-minute Calendly booking.",
   alternates: {
     canonical: getAbsoluteUrl("/contact"),
   },
@@ -52,7 +52,6 @@ export default function ContactPage() {
   const channels = [
     { label: "Email", value: portfolio.email, href: `mailto:${portfolio.email}` },
     { label: "15m Call", value: "Schedule via Calendly", href: portfolio.calendlyUrl },
-    { label: "Resume", value: "Google Drive Folder", href: portfolio.resumeUrl },
     { label: "GitHub", value: portfolio.links.github.label, href: portfolio.links.github.href },
     { label: "LinkedIn", value: portfolio.links.linkedin.label, href: portfolio.links.linkedin.href },
     { label: "X", value: portfolio.links.x.label, href: portfolio.links.x.href },

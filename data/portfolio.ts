@@ -90,8 +90,6 @@ export const portfolio = {
   email: "shahmeet644@gmail.com",
   phone: "+91 8080037798",
   locationFull: "Pune",
-  resumeUrl:
-    "https://drive.google.com/drive/folders/1xQUTthMHDokDid00l1y2SXnD6ShH6dld?usp=sharing",
   calendlyUrl: "https://calendly.com/meet6338/15-min-meeting",
   avatarPath: "/pfpimage.jpg",
 

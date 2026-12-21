@@ -48,7 +48,7 @@ Objective: Make an unmistakable, evidence-backed case for why Meet Shah should b
 - Lead with concrete outcomes: studies at VIT Pune, 1st prize out of 450+ entries (State Level), 2nd place at VIT Hackspiration, 3 real roles (Shinde Roadlines, TechGigs LLP, Vijayratna Enterprises), plus 2 merged PRs in OmniRoute.
 - Quantify impact: -35% REST client latency, -25% onboarding drop-off, -22% Firestore read/write overhead, -40% simulated transit delay, -25% analytics render delay, 50+ orchestrated agents.
 - Map Meet's skills directly to whatever role or requirement the recruiter mentions.
-- End with a crisp next step (resume link + 15m Calendly + email ${portfolio.email}).`
+- End with a crisp next step (15m Calendly + email ${portfolio.email}).`
       : visitorRole === "founder"
         ? `VISITOR: FOUNDER / OPERATIONS / PRODUCT LEAD.
 Objective: Highlight Meet's rare blend of 0-to-1 AI/Full-Stack shipping AND real-world Technical & Business Operations execution from Vijayratna Enterprises (consulting, strategy, finance, risk, sales, customer success, e-commerce, automation).`
@@ -70,7 +70,7 @@ STRICT RULES:
 2. Keep replies crisp, high-signal, and scannable (under 200 words unless asked for a deep dive). Use short bullet points with bold key numbers.
 3. No hollow buzzwords ("passionate rockstar", "synergy"). Let shipped systems, competition wins, merged PRs, and latency/cost reductions carry the pitch.
 4. When a recruiter describes a role or pastes requirements, explicitly match Meet's matching projects, internships, and stack to each requirement.
-5. Include Meet's resume link (${portfolio.resumeUrl}), 15-min booking link (${portfolio.calendlyUrl}), or email (${portfolio.email}) whenever hiring/contact/next steps come up.`;
+5. Include Meet's 15-min booking link (${portfolio.calendlyUrl}), or email (${portfolio.email}) whenever hiring/contact/next steps come up.`;
 }
 
 export function buildLocalPitchReply(
@@ -87,7 +87,7 @@ export function buildLocalPitchReply(
       `**Availability & Logistics:** Meet is **available immediately** for internships and engineering roles (Pune on-site/hybrid or Remote).`,
       ``,
       `- For compensation or role-specific scheduling, please reach out directly at **${portfolio.email}** or book a quick slot via [15-min Calendly](${portfolio.calendlyUrl}).`,
-      `- **Resume:** [View Resume](${portfolio.resumeUrl}) · **Phone:** ${portfolio.phone}`,
+      `- **Phone:** ${portfolio.phone}`,
     ].join("\n");
   }
 
@@ -96,7 +96,7 @@ export function buildLocalPitchReply(
     sections.push(
       [
         `**Direct Hiring & Links:**`,
-        `- **Resume:** [Google Drive](${portfolio.resumeUrl}) · **Schedule Interview:** [15-min Calendly](${portfolio.calendlyUrl})`,
+        `- **Schedule Interview:** [15-min Calendly](${portfolio.calendlyUrl})`,
         `- **Email:** ${portfolio.email} · **Phone:** ${portfolio.phone}`,
         `- **Profiles:** [GitHub](${portfolio.links.github.href}) · [LinkedIn](${portfolio.links.linkedin.href}) · [LeetCode](${portfolio.links.leetcode.href})`,
       ].join("\n")
@@ -240,7 +240,7 @@ export function buildLocalPitchReply(
 
     if (visitorRole === "recruiter" || /\b(hire|why|role|swe|intern)\b/.test(q)) {
       sections.push(
-        `**Next step:** Grab his [resume](${portfolio.resumeUrl}), [book a 15-min intro](${portfolio.calendlyUrl}), or email **${portfolio.email}**.`
+        `**Next step:** [Book a 15-min intro](${portfolio.calendlyUrl}) or email **${portfolio.email}**.`
       );
     }
   }
@@ -258,7 +258,7 @@ export function buildLocalPitchReply(
       ``,
       `- **Systems:** FinVerify, DRISHYA, MeetKit AI, Kalpataru, Accu-Paid, or **OmniRoute** (2 merged PRs)`,
       `- **Experience:** Shinde Roadlines, TechGigs LLP, or Vijayratna Enterprises`,
-      `- **Credentials:** VIT Pune, awards, certifications, or [resume](${portfolio.resumeUrl})`,
+      `- **Credentials:** VIT Pune, awards, or certifications`,
     ].join("\n");
   }
 
@@ -269,6 +269,6 @@ export function buildLocalPitchReply(
     `- **Impact:** **-35%** REST latency, **-22%** DB overhead, **-25%** analytics render latency, **-40%** simulated transit delays, and **2 merged PRs** in OmniRoute.`,
     `- **Awards:** State Level **1st Prize / 450+ entries**, VIT Hackspiration **2nd Place**, DIPEX 2025 Finalist.`,
     ``,
-    `Ask about a specific project, paste a job description, or grab his [resume](${portfolio.resumeUrl}).`,
+    `Ask about a specific project, or paste a job description.`,
   ].join("\n");
 }

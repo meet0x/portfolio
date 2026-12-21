@@ -182,3 +182,11 @@ test("site uses the meet0x.com domain and new social handles", async () => {
   expect(all).not.toContain("meet-shah-co");
   expect(all).not.toContain("github.com/Meet6338-X");
 });
+
+test("no resume link anywhere", async () => {
+  const { readFileSync } = await import("node:fs");
+  expect(Object.keys(portfolio)).not.toContain("resumeUrl");
+  for (const f of ["components/HeroDrawer.tsx", "components/PortfolioChat.tsx", "app/contact/page.tsx", "lib/chat-engine.ts", "lib/markdown.ts"]) {
+    expect(readFileSync(f, "utf8")).not.toMatch(/resumeUrl|drive\.google\.com/);
+  }
+});

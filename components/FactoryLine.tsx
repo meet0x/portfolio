@@ -15,7 +15,7 @@ const controlPlane = [
 /** Software-factory mashup: a parcel rides a conveyor through five stations. */
 export function FactoryLine() {
   return (
-    <section aria-label="Software factory" className="pb-16 sm:pb-20">
+    <section aria-label="Software factory" className="pb-9 sm:pb-11">
       <div className="hairline-b mb-7 flex items-baseline justify-between gap-4 pb-2.5">
         <h2
           className="font-mono-meta m-0 text-[12px] font-medium uppercase tracking-[0.08em]"

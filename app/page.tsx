@@ -20,7 +20,6 @@ import { HeroDrawer } from "@/components/HeroDrawer";
 import { HighlightText } from "@/components/HighlightText";
 import { PortfolioShell } from "@/components/PortfolioShell";
 import { portfolio } from "@/data/portfolio";
-import { getAllBlogPosts } from "@/lib/blog";
 import { getGitHubContributions } from "@/lib/github";
 import { renderPortfolioMarkdown } from "@/lib/markdown";
 import { getAbsoluteUrl } from "@/lib/site";
@@ -33,12 +32,6 @@ const FEATURED_PROJECTS = [
   "nitivayu",
   "integrated-parcel-transportation",
   "meetkit-ai",
-];
-
-const FEATURED_POSTS = [
-  "designing-temporal-durable-execution",
-  "designing-google-search",
-  "designing-proximity-search-geospatial",
 ];
 
 export const metadata: Metadata = {
@@ -98,12 +91,9 @@ function SectionHeader({
 }
 
 export default async function HomePage() {
-  const [contributions, markdown, blogPosts] = await Promise.all([
+  const [contributions, markdown] = await Promise.all([
     getGitHubContributions(portfolio.handle),
     Promise.resolve(renderPortfolioMarkdown()),
-    Promise.resolve(
-      getAllBlogPosts().filter((p) => FEATURED_POSTS.includes(p.slug)),
-    ),
   ]);
   const featuredProjects = FEATURED_PROJECTS.map((id) =>
     portfolio.projects.find((p) => p.id === id),
@@ -195,7 +185,7 @@ export default async function HomePage() {
         <ScrollReveal />
         <CursorCrosshair />
         {/* 2. Hero / Identity Block */}
-        <section aria-labelledby="hero-name" className="pb-14 sm:pb-20">
+        <section aria-labelledby="hero-name" className="pb-9 sm:pb-11">
           <div className="flex items-start justify-between gap-4 sm:gap-6">
             <div className="min-w-0 flex-1">
               <div
@@ -208,7 +198,7 @@ export default async function HomePage() {
                   aria-hidden="true"
                 />
                 <span>
-                  {portfolio.status} · {portfolio.locations} · {portfolio.availability}
+                  {portfolio.status} · {portfolio.locations}
                 </span>
               </div>
 
@@ -307,27 +297,8 @@ export default async function HomePage() {
           </div>
         </section>
 
-        <FilmSection />
-
-        {/* 3. About */}
-        <section aria-label="About" className="pb-16 sm:pb-20">
-          <SectionHeader title="About" />
-          <div
-            className="flex flex-col gap-4 text-[15.5px] leading-[1.68]"
-            style={{ color: "var(--text-secondary)" }}
-          >
-            {portfolio.about.map((paragraph, idx) => (
-              <p key={idx} className="m-0">
-                <HighlightText text={paragraph} />
-              </p>
-            ))}
-          </div>
-        </section>
-
-        <FactoryLine />
-
         {/* 4. Activity */}
-        <section aria-label="GitHub Activity" className="pb-16 sm:pb-20">
+        <section aria-label="GitHub Activity" className="pb-9 sm:pb-11">
           <SectionHeader
             title="Activity"
             actionLabel="Knowledge graph"
@@ -381,8 +352,27 @@ export default async function HomePage() {
           </div>
         </section>
 
+        <FilmSection />
+
+        {/* 3. About */}
+        <section aria-label="About" className="pb-9 sm:pb-11">
+          <SectionHeader title="About" />
+          <div
+            className="flex flex-col gap-4 text-[15.5px] leading-[1.68]"
+            style={{ color: "var(--text-secondary)" }}
+          >
+            {portfolio.about.map((paragraph, idx) => (
+              <p key={idx} className="m-0">
+                <HighlightText text={paragraph} />
+              </p>
+            ))}
+          </div>
+        </section>
+
+        <FactoryLine />
+
         {/* 5. Work & Technical Operations */}
-        <section aria-label="Work Experience" className="pb-16 sm:pb-20">
+        <section aria-label="Work Experience" className="pb-9 sm:pb-11">
           <SectionHeader title="Work" />
           <div className="space-y-9">
             {portfolio.work.map((job) => (
@@ -468,7 +458,7 @@ export default async function HomePage() {
         </section>
 
         {/* 6. Projects & Systems */}
-        <section aria-label="Selected Projects" className="pb-16 sm:pb-20">
+        <section aria-label="Selected Projects" className="pb-9 sm:pb-11">
           <SectionHeader title="Projects" />
           <div className="space-y-10">
             {featuredProjects.map(renderProject)}
@@ -487,7 +477,7 @@ export default async function HomePage() {
         </section>
 
         {/* Education & Self-Learning */}
-        <section aria-label="Education and Self-Learning" className="pb-16 sm:pb-20">
+        <section aria-label="Education and Self-Learning" className="pb-9 sm:pb-11">
           <SectionHeader title="Education" />
           <div className="space-y-2">
             {portfolio.education.map((edu) => (
@@ -523,58 +513,8 @@ export default async function HomePage() {
           </div>
         </section>
 
-        {/* 8. Blog */}
-        <section aria-label="Blog" className="pb-16 sm:pb-20">
-          <SectionHeader
-            title="Blog"
-            actionLabel="All posts"
-            actionHref="/blog"
-          />
-
-          <div className="space-y-7">
-            {blogPosts.map((post) => (
-              <article key={post.slug} className="ledger-row">
-                <div
-                  className="font-mono-meta text-[12.5px]"
-                  style={{ color: "var(--text-muted)" }}
-                >
-                  {post.date} · {post.readingTime}
-                </div>
-
-                <div>
-                  <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
-                    <h3 className="m-0 text-[15.5px] font-medium">
-                      <Link
-                        href={`/blog/${post.slug}`}
-                        className="editorial-link"
-                      >
-                        {post.title}
-                      </Link>
-                    </h3>
-                    <a
-                      href={`/blog/${post.slug}.md`}
-                      className="font-mono-meta hairline-box px-1.5 py-[1px] text-[11px] no-underline transition-colors duration-200"
-                      style={{ color: "var(--text-muted)" }}
-                      title={`Raw Markdown for ${post.title}`}
-                    >
-                      .md ↗
-                    </a>
-                  </div>
-
-                  <p
-                    className="mt-1.5 mb-0 text-[14.5px] leading-[1.6]"
-                    style={{ color: "var(--text-secondary)" }}
-                  >
-                    {post.abstract}
-                  </p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
         {/* 9. Open Source */}
-        <section aria-label="Open Source Contributions" className="pb-16 sm:pb-20">
+        <section aria-label="Open Source Contributions" className="pb-9 sm:pb-11">
           <SectionHeader title="Open Source" />
           <div className="space-y-8">
             {portfolio.openSource.map((contrib) => (

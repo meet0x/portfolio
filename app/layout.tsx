@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Newsreader } from "next/font/google";
 import "./globals.css";
+import { PrintSheet } from "@/components/PrintSheet";
 import { PortfolioChat } from "@/components/PortfolioChat";
 import { portfolio } from "@/data/portfolio";
 import { getAbsoluteUrl, getSiteUrl } from "@/lib/site";
@@ -150,6 +151,7 @@ export default function RootLayout({
       <body>
         <div className="site-shell">{children}</div>
         <PortfolioChat />
+        <PrintSheet />
       </body>
     </html>
   );

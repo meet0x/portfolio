@@ -156,7 +156,7 @@ export const portfolio = {
       monogram: "TG",
       company: "TechGigs LLP",
       companyUrl: "https://www.linkedin.com/company/techgigs/posts/",
-      role: "Mobile Engineer",
+      role: "Mobile Engineer Intern",
       employmentType: "",
       location: "Pune",
       summary:
@@ -254,7 +254,7 @@ export const portfolio = {
       id: "integrated-parcel-transportation",
       leftLabel: "Logistics · 2025",
       name: "Integrated Parcel Transportation Management System",
-      subtitle: "1st Prize / 450+ entries · State Level Competition",
+      subtitle: "1st Prize / 450+ entries · DIPEX 2025 National Finalist",
       summary:
         "Real-time parcel tracking, fleet data and route planning.",
       bullets: [
@@ -333,7 +333,7 @@ export const portfolio = {
       id: "kalpataru",
       leftLabel: "ML / Agri · 2025",
       name: "Kalpataru — Agricultural AI Platform",
-      subtitle: "DIPEX 2025 National Finalist",
+      subtitle: "Crop disease and market forecasting",
       summary:
         "Farm AI that detects leaf disease and forecasts market rates and irrigation needs.",
       bullets: [
@@ -343,7 +343,7 @@ export const portfolio = {
       stack: ["Python", "MobileNetV2", "LSTM", "XGBoost", "Prophet"],
       repoUrl: "https://github.com/meet0x/kalpataru",
       year: 2025,
-      highlight: "DIPEX 2025 National Level Finalist",
+      highlight: "Leaf disease detection and price forecasts",
     },
     {
       id: "accu-paid",
@@ -507,7 +507,7 @@ export const portfolio = {
   awards: [
     "**1st Prize Winner** — State Level Project Competition at MM Polytechnic (**450+ entries**, logistics & ML)",
     "**2nd Place Winner** — Hackspiration Hackathon at VIT Pune (Algorand blockchain + AI decision workflows)",
-    "**National Level Finalist** — DIPEX 2025 National Level Project Expo",
+    "**National Level Finalist** — DIPEX 2025 National Level Project Expo (Integrated Parcel Management System)",
   ],
 
   openSource: [

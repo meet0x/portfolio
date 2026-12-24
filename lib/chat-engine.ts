@@ -171,7 +171,7 @@ export function buildLocalPitchReply(
     sections.push(
       [
         `**Education:**`,
-        `- **VIT Pune (2025–Present):** B.Tech in Information Technology${/\b(cgpa|gpa|grade|marks)\b/.test(q) ? " — **9.29 / 10.0 CGPA**" : ""} (Hackspiration Hackathon 2nd Place).`,
+        `- **VIT Pune (2025–Present):** B.Tech in Information Technology${/\b(cgpa|gpa|grade|marks)\b/.test(q) ? " — **9.42 / 10.0 CGPA**" : ""} (Hackspiration Hackathon 2nd Place).`,
         `- **AISSMS Polytechnic, Pune (2022–2025):** Diploma in Computer Engineering — **94.12%** (Distinction).`,
       ].join("\n")
     );

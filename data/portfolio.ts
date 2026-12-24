@@ -93,7 +93,7 @@ export const portfolio = {
   calendlyUrl: "https://calendly.com/meet6338/15-min-meeting",
   avatarPath: "/pfpimage.jpg",
 
-  bio: "AI Engineer and Full-Stack Software Engineer. B.Tech IT at VIT Pune (**9.29 CGPA**). I build LLM verification pipelines, multi-agent systems, mobile apps of every kind, and AI automation for business operations. I won **1st prize out of 450+ entries** at a state-level logistics competition and **2nd place** at the VIT Pune Hackspiration hackathon.",
+  bio: "AI Engineer and Full-Stack Software Engineer. B.Tech IT at VIT Pune (**9.42 CGPA**). I build LLM verification pipelines, multi-agent systems, mobile apps of every kind, and AI automation for business operations. I won **1st prize out of 450+ entries** at a state-level logistics competition and **2nd place** at the VIT Pune Hackspiration hackathon.",
 
   links: {
     website: { label: "meet0x.com", href: "https://meet0x.com" },

@@ -124,9 +124,9 @@ test("chat engine detects visitor role and tailors pitch", () => {
 });
 
 test("CGPA appears once, in the bio only", () => {
-  expect(portfolio.bio.split("9.29 CGPA").length - 1).toBe(1);
+  expect(portfolio.bio.split("9.42 CGPA").length - 1).toBe(1);
   const rest = JSON.stringify([portfolio.about, portfolio.work, portfolio.projects]);
-  expect(rest).not.toContain("9.29");
+  expect(rest).not.toContain("9.42");
   expect(rest).not.toContain("CGPA");
 });
 
@@ -150,9 +150,9 @@ test("github contributions parser computes totals and streaks accurately", () =>
 
 test("chat shows CGPA only when the visitor asks for it", () => {
   const edu = buildLocalPitchReply("education at vit", "recruiter");
-  expect(edu).not.toContain("9.29");
+  expect(edu).not.toContain("9.42");
   const asked = buildLocalPitchReply("what is your cgpa", "recruiter");
-  expect(asked).toContain("9.29");
+  expect(asked).toContain("9.42");
 });
 
 test("removed capacity tool redirects home, film files are cached", async () => {

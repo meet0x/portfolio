@@ -1,4 +1,4 @@
-"""Turn the one-page resume PDF into public/sheet/sheet.v1.html, used by the print view.
+"""Turn the one-page resume PDF into public/sheet/sheet.v2.html, used by the print view.
 
 Needs pymupdf, fonttools and pillow.
 
@@ -9,6 +9,9 @@ from pathlib import Path
 
 import fitz
 from fontTools import subset
+from fontTools.pens.cu2quPen import Cu2QuPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.ttLib import newTable
 from PIL import Image
 
 pdf, fonts, photo = sys.argv[1], Path(sys.argv[2]), sys.argv[3]
@@ -34,6 +37,34 @@ for block in page.get_text("dict")["blocks"]:
                 f'font-weight="{weight}" fill="#{s["color"]:06x}">{html.escape(s["text"])}</text>'
             )
 
+
+def to_truetype(font):
+    """Chrome saves CFF web fonts as Type 3, which some resume parsers misread. TrueType stays a real font."""
+    glyphs, order = font.getGlyphSet(), font.getGlyphOrder()
+    out = {}
+    for name in order:
+        pen = TTGlyphPen(glyphs)
+        glyphs[name].draw(Cu2QuPen(pen, 0.5, reverse_direction=True))
+        out[name] = pen.glyph()
+    font["loca"], font["glyf"] = newTable("loca"), newTable("glyf")
+    font["glyf"].glyphOrder, font["glyf"].glyphs = order, out
+    for name in order:
+        out[name].recalcBounds(font["glyf"])
+        font["hmtx"][name] = (font["hmtx"][name][0], getattr(out[name], "xMin", 0))
+    maxp = font["maxp"]
+    maxp.tableVersion = 0x00010000
+    for key in ("maxTwilightPoints", "maxStorage", "maxFunctionDefs", "maxInstructionDefs", "maxStackElements",
+                "maxSizeOfInstructions", "maxComponentElements", "maxPoints", "maxContours",
+                "maxCompositePoints", "maxCompositeContours", "maxComponentDepth"):
+        setattr(maxp, key, 0)
+    maxp.maxZones = 1
+    font["post"].formatType, font["post"].extraNames, font["post"].mapping = 2.0, [], {}
+    del font["CFF "]
+    if "VORG" in font:
+        del font["VORG"]
+    font.sfntVersion = "\x00\x01\x00\x00"
+
+
 faces = []
 for weight, name in ((400, "IBMPlexSans-Regular.otf"), (600, "IBMPlexSans-SemiBold.otf")):
     opts = subset.Options(flavor="woff", layout_features=[])
@@ -41,6 +72,7 @@ for weight, name in ((400, "IBMPlexSans-Regular.otf"), (600, "IBMPlexSans-SemiBo
     sub = subset.Subsetter(opts)
     sub.populate(text="".join(used[weight]))
     sub.subset(font)
+    to_truetype(font)
     out = io.BytesIO()
     font.flavor = "woff"
     font.save(out)
@@ -70,6 +102,6 @@ out = (
     f'<style>{"".join(faces)}</style><svg viewBox="0 0 {n(W)} {n(H)}" font-family="Sheet">'
     f'{image}{rules}{"".join(texts)}</svg>{links}'
 )
-dest = Path(__file__).parent.parent / "public/sheet/sheet.v1.html"
+dest = Path(__file__).parent.parent / "public/sheet/sheet.v2.html"
 dest.write_text(out, encoding="utf8", newline="\n")
 print(dest.name, len(out) // 1024, "KB;", len(texts), "text runs;", links.count("<a "), "links;", rules.count("<rect"), "rules")

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-const SRC = "/sheet/sheet.v2.html";
+const SRC = "/sheet/sheet.v3.html";
 const PRINT_TITLE = "Meet Shah - AI Engineer";
 
 /** Holds the one-page sheet shown by the print stylesheet. Never visible on screen. */

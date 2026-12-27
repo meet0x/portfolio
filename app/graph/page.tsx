@@ -50,14 +50,14 @@ const clusters = [
     nodes: [
       { label: "Shinde Roadlines", detail: "Full Stack & ML · Parcel Mgmt System", href: "https://github.com/meet0x/App-Roadline" },
       { label: "Parcel Mgmt", detail: "1st Prize / 450+ · mobile + routing", href: "https://github.com/meet0x/delivery_app" },
-      { label: "TechGigs LLP", detail: "Mobile Intern (-35% latency)", href: "" },
+      { label: "TechGigs LLP", detail: "Mobile Intern · REST API layer, 17+ screens", href: "" },
     ],
   },
   {
     domain: "Tech Ops & Strategy",
     nodes: [
       { label: "Zoolibots", detail: "ITC Ledger (GST reconciliation, planned) on 66 skills, 22 actions, MCP + Hono + Postgres", href: "https://github.com/meet0x/Zoolibots" },
-      { label: "Vijayratna Ent.", detail: "AI Engineer (1 yr)", href: "" },
+      { label: "Vijayratna Ent.", detail: "AI Engineer · Vijayratna Reset", href: "" },
       { label: "Consulting & Ops", detail: "Strategy, Product, Finance, Risk, Sales", href: "" },
       { label: "VIT Pune / AISSMS", detail: "B.Tech IT · Diploma CS (94.12%)", href: "" },
     ],

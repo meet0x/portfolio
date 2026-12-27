@@ -133,19 +133,13 @@ export const portfolio = {
       employmentType: "",
       location: "",
       summary:
-        "I built a parcel management system with live fleet tracking for goods transport.",
+        "I built the Integrated Parcel Management System: a driver app, ML models and an analytics system for a goods transport company.",
       bullets: [
-        "I built mobile apps for drivers and dispatch, with live sync and route planning.",
-        "Machine learning cut simulated transit delays by **40%**.",
+        "Won **1st prize among 450+ entries** at Technofest 2K25 (state level) and exhibited at **DIPEX 2025**.",
+        "Worked on the ground with drivers to build a Flutter app that **20+ drivers** use for routes and operations.",
+        "Brought trip fuel, tolls, wages and profit data into one place, then built **ML models** and the **analytics system** on top of it.",
       ],
-      stack: [
-        "Machine Learning",
-        "Flutter",
-        "Firebase",
-        "Python",
-        "Route Optimization",
-        "Full-Stack",
-      ],
+      stack: ["Python", "Machine Learning", "Flutter", "Firebase"],
       link: {
         label: "App-Roadline ↗",
         href: "https://github.com/meet0x/App-Roadline",
@@ -160,19 +154,12 @@ export const portfolio = {
       employmentType: "",
       location: "Pune",
       summary:
-        "I built mobile app modules and backend services in a team.",
+        "I built the data layer and core modules of a Flutter app in a team.",
       bullets: [
-        "I linked app screens to external APIs and cut client response time by **35%**.",
-        "I built sign-in, server functions and caching rules. Onboarding drop-off fell **25%** and database load fell **22%**.",
+        "Built the **REST API layer** that connects **17+ Flutter screens** to live backend data.",
+        "Built the **authentication** and **chat** modules, plus **caching** that cuts repeat database reads.",
       ],
-      stack: [
-        "Flutter",
-        "Dart",
-        "GitHub",
-        "Firebase",
-        "Cloud Functions",
-        "REST APIs",
-      ],
+      stack: ["Flutter", "Dart", "Firebase", "Cloud Functions", "REST APIs"],
     },
     {
       period: "Apr 2023 – Mar 2024",
@@ -183,29 +170,13 @@ export const portfolio = {
       employmentType: "",
       location: "Pune",
       summary:
-        "I automated invoicing, sales and risk tasks for a business.",
+        "I built Vijayratna Reset, printer reset software for Epson and Canon, and automated invoicing.",
       bullets: [
-        "I built AI scripts and tracking tools that removed manual handoffs in daily work.",
+        "Built **Vijayratna Reset** for Epson and Canon printers. It became a **second revenue stream**.",
+        "Connected printer hardware to the software: it **backs up printer memory** before a reset and **checks device state** after.",
+        "Automated **manual invoicing** and **Tally-to-system handoffs** with Python/AI scripts and tracking tools across sales and CRM.",
       ],
-      stack: [
-        "Business Operations",
-        "Business Development",
-        "AI Automation",
-        "Systems Design",
-        "Consulting",
-        "Customer Success",
-        "E-Commerce",
-        "Engineering",
-        "Finance",
-        "Leadership",
-        "Marketing",
-        "Operations",
-        "Product",
-        "Risk",
-        "Sales",
-        "Startups",
-        "Strategy",
-      ],
+      stack: ["JavaScript (Electron)", "Python", "C++", "C#"],
     },
   ] satisfies WorkEntry[],
 
@@ -254,12 +225,12 @@ export const portfolio = {
       id: "integrated-parcel-transportation",
       leftLabel: "Logistics · 2025",
       name: "Integrated Parcel Transportation Management System",
-      subtitle: "1st Prize / 450+ entries · DIPEX 2025 National Finalist",
+      subtitle: "1st Prize / 450+ entries · exhibited at DIPEX 2025",
       summary:
         "Real-time parcel tracking, fleet data and route planning.",
       bullets: [
         "I built live driver and dispatch apps that sync fleet data.",
-        "Route planning cut simulated transit delays by **40%**.",
+        "I brought trip fuel, tolls, wages and profit data together and built ML models on it.",
       ],
       stack: ["Flutter", "Firebase", "Python", "Route Optimization"],
       repoUrl: "https://github.com/meet0x/delivery_app",
@@ -507,7 +478,7 @@ export const portfolio = {
   awards: [
     "**1st Prize Winner** — State Level Project Competition at MM Polytechnic (**450+ entries**, logistics & ML)",
     "**2nd Place Winner** — Hackspiration Hackathon at VIT Pune (Algorand blockchain + AI decision workflows)",
-    "**National Level Finalist** — DIPEX 2025 National Level Project Expo (Integrated Parcel Management System)",
+    "**Exhibited** — DIPEX 2025, state-level project exhibition (Integrated Parcel Management System)",
   ],
 
   openSource: [

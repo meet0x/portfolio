@@ -46,7 +46,7 @@ export function buildRecruiterSystemPrompt(visitorRole: VisitorRole): string {
       ? `VISITOR: RECRUITER / HIRING MANAGER.
 Objective: Make an unmistakable, evidence-backed case for why Meet Shah should be shortlisted and hired immediately.
 - Lead with concrete outcomes: studies at VIT Pune, 1st prize out of 450+ entries (State Level), 2nd place at VIT Hackspiration, 3 real roles (Shinde Roadlines, TechGigs LLP, Vijayratna Enterprises), plus 2 merged PRs in OmniRoute.
-- Quantify impact: -35% REST client latency, -25% onboarding drop-off, -22% Firestore read/write overhead, -40% simulated transit delay, -25% analytics render delay, 50+ orchestrated agents.
+- Quantify impact only with real figures: 20+ drivers on the parcel app, 17+ Flutter screens on the TechGigs API layer, a second revenue stream from Vijayratna Reset, 50+ agents in MeetKit AI. Never invent percentages.
 - Map Meet's skills directly to whatever role or requirement the recruiter mentions.
 - End with a crisp next step (15m Calendly + email ${portfolio.email}).`
       : visitorRole === "founder"
@@ -148,17 +148,17 @@ export function buildLocalPitchReply(
   }
   if (/\b(shinde|roadline|parcel|delivery|logistics)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **Shinde Roadlines (Aug 2024 – Apr 2025):** Full Stack Engineer & ML Engineer on the Integrated Parcel Management System—built mobile apps with live tracking and route optimization cutting simulated transit delays by **40%** (State Level **1st Prize / 450+ entries**, **DIPEX 2025 National Finalist**).`
+      `- **Shinde Roadlines (Aug 2024 – Apr 2025):** Full Stack Engineer & ML Engineer on the Integrated Parcel Management System—worked on the ground with drivers to build a Flutter app used by **20+ drivers**, then ML models and an analytics system on trip fuel, tolls, wages and profit data (State Level **1st Prize / 450+ entries**, exhibited at **DIPEX 2025**).`
     );
   }
   if (/\b(techgigs|flutter|dart|firebase)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **TechGigs LLP (Jun–Jul 2024):** Mobile Engineer Intern—integrated REST APIs (**-35%** latency), built Firebase Auth + Cloud Functions + Firestore rules (**-25%** onboarding drop-off, **-22%** DB read/write overhead).`
+      `- **TechGigs LLP (Jun–Jul 2024):** Mobile Engineer Intern—built the **REST API layer** connecting **17+ Flutter screens** to live data, the authentication and chat modules, and caching to cut repeat database reads.`
     );
   }
   if (/\b(vijayratna|ops|operation|business|consult|strategy|finance|risk|sales|marketing|customer|ecommerce)\b/.test(q)) {
     matchedSpecifics.push(
-      `- **Vijayratna Enterprises (Apr 2023 – Mar 2024):** AI Engineer—automated invoicing, sales and risk tasks with SOP-based workflows.`
+      `- **Vijayratna Enterprises (Apr 2023 – Mar 2024):** AI Engineer—built **Vijayratna Reset** (Electron, Python, C++, C#) for Epson and Canon printers, a **second revenue stream**; it backs up printer memory before resets and verifies device state after. Also automated invoicing and Tally-to-system handoffs.`
     );
   }
 
@@ -212,7 +212,7 @@ export function buildLocalPitchReply(
     }
     if (/\b(swe|software|backend|full[- ]?stack|frontend|api|rest|typescript|node|next|react|web|java|c\+\+|dsa)\b/.test(q)) {
       matchedTracks.push(
-        `- **SWE, Backend & Full-Stack Track:** Built REST/Firebase backends & Flutter apps (**-35%** latency, **-22%** DB overhead at **TechGigs**; **-40%** simulated transit delays at **Shinde Roadlines**), TypeScript/Next.js systems, **50+ C++ DSA** implementations, and **${contributions.totalContributions} GitHub contributions** (**${contributions.longestStreak}d** streak).`
+        `- **SWE, Backend & Full-Stack Track:** Built REST/Firebase backends & Flutter apps (REST API layer for **17+ screens** at **TechGigs**; driver app used by **20+ drivers** at **Shinde Roadlines**), TypeScript/Next.js systems, **50+ C++ DSA** implementations, and **${contributions.totalContributions} GitHub contributions** (**${contributions.longestStreak}d** streak).`
       );
     }
     if (/\b(ops|operation|consult|product|business|strategy|founder)\b/.test(q)) {
@@ -224,8 +224,8 @@ export function buildLocalPitchReply(
     if (matchedTracks.length === 0) {
       matchedTracks.push(
         `- **Experience:** B.Tech IT at VIT Pune alongside 3 real roles (**Shinde Roadlines**, **TechGigs LLP**, **Vijayratna Enterprises**).`,
-        `- **Verified Impact:** **-35%** REST latency, **-22%** DB overhead, **-25%** analytics render delay, **-40%** logistics transit delay, **2 merged PRs** in OmniRoute.`,
-        `- **Competitive Proof:** **1st Prize / 450+ entries** (State Level), **2nd Place** at VIT Hackspiration, and **DIPEX 2025 National Finalist**.`
+        `- **Verified Impact:** **20+ drivers** on the parcel app, **17+ Flutter screens** wired to live data, a **second revenue stream** from Vijayratna Reset, **2 merged PRs** in OmniRoute.`,
+        `- **Competitive Proof:** **1st Prize / 450+ entries** (State Level), **2nd Place** at VIT Hackspiration, and exhibited at **DIPEX 2025**.`
       );
     }
 
@@ -266,7 +266,7 @@ export function buildLocalPitchReply(
     `**Meet Shah** is a B.Tech IT engineer at VIT Pune combining **AI/LLM systems, full-stack engineering, and technical business operations**:`,
     ``,
     `- **Experience:** Shinde Roadlines (Full Stack Engineer & ML Engineer), TechGigs LLP (Mobile Engineer Intern), and Vijayratna Enterprises (AI Engineer).`,
-    `- **Impact:** **-35%** REST latency, **-22%** DB overhead, **-25%** analytics render latency, **-40%** simulated transit delays, and **2 merged PRs** in OmniRoute.`,
+    `- **Impact:** a driver app used by **20+ drivers**, **17+ Flutter screens** wired to live data, a **second revenue stream** from Vijayratna Reset, and **2 merged PRs** in OmniRoute.`,
     `- **Awards:** State Level **1st Prize / 450+ entries**, VIT Hackspiration **2nd Place**, DIPEX 2025 Finalist.`,
     ``,
     `Ask about a specific project, or paste a job description.`,

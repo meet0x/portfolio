@@ -21,8 +21,8 @@ html[data-theme="light"] {
   --heat-2: #8fa8be;
   --heat-3: #4d7496;
   --heat-4: #1b3e5e;
-  --grid-minor: rgba(22, 22, 21, 0.045);
-  --grid-major: rgba(22, 22, 21, 0.11);
+  --grid-minor: rgba(22, 22, 21, 0.025);
+  --grid-major: rgba(22, 22, 21, 0.06);
   --blueprint-opacity: 1;
   --grain-opacity: 0.018;
   color-scheme: light;
@@ -48,8 +48,8 @@ html[data-theme="cyanotype"] {
   --heat-2: rgba(242, 247, 252, 0.48);
   --heat-3: rgba(242, 247, 252, 0.72);
   --heat-4: #f2f7fc;
-  --grid-minor: rgba(235, 245, 255, 0.045);
-  --grid-major: rgba(235, 245, 255, 0.085);
+  --grid-minor: rgba(235, 245, 255, 0.025);
+  --grid-major: rgba(235, 245, 255, 0.05);
   --blueprint-opacity: 1;
   --grain-opacity: 0.04;
   color-scheme: dark;

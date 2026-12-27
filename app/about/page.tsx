@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "What has Meet shipped in production or open source?",
-    a: "At TechGigs LLP he built mobile apps and backends (-35% client response time, -22% database load). At Shinde Roadlines he cut simulated transit delay by 40%. At Vijayratna Enterprises he automated business tasks. He has 2 merged PRs (#11598, #11609) in OmniRoute.",
+    a: "At Shinde Roadlines he built the Integrated Parcel Management System: a Flutter app used by 20+ drivers, plus ML models and analytics on trip data. At TechGigs LLP he built the REST API layer for 17+ Flutter screens and the auth and chat modules. At Vijayratna Enterprises he built Vijayratna Reset, printer reset software that became a second revenue stream. He has 2 merged PRs (#11598, #11609) in OmniRoute.",
   },
   {
     q: "How can recruiters or teams schedule an intro call?",
